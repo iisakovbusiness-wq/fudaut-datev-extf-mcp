@@ -1,0 +1,23 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      datevStapelOrdner:
+        type: string
+        description: "Absolute directory path containing DATEV EXTF CSV batches (isolated single-folder root)."
+      datevStapelSchreiben:
+        type: boolean
+        default: false
+        description: "Set true only to allow creating new unlocked EXTF_*.csv files (never overwrites)."
+  commandFunction:
+    |-
+    (config) => ({
+      command: 'node',
+      args: ['src/server.mjs'],
+      env: {
+        ...(config.datevStapelOrdner ? { DATEV_STAPEL_ORDNER: config.datevStapelOrdner } : {}),
+        ...(config.datevStapelSchreiben ? { DATEV_STAPEL_SCHREIBEN: '1' } : {})
+      }
+    })

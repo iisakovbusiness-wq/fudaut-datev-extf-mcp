@@ -108,7 +108,10 @@ Or from a pinned local checkout (recommended for production folders):
 
 ### Production Document & ERP Handoff
 
-Need a production document intake or ERP handoff, one-off or as managed monthly operation? -> https://www.fudaut.com/de/belegeingang (English overview: https://www.fudaut.com/en/invoice-intake)
+Need a production document intake, ERP handoff, or multi-step agentic department workflow, one-off or as managed monthly operation?
+- Agentic Department Operations (English): https://www.fudaut.com/en/agentic-operations
+- Agentische Prozess-Transformation (Deutsch): https://www.fudaut.com/de/agentische-prozesse
+- Document Intake & DATEV Handoff: https://www.fudaut.com/en/invoice-intake · https://www.fudaut.com/de/belegeingang
 
 ---
 
@@ -215,7 +218,10 @@ server.json                     Metadaten nach Official MCP Registry Schema (202
 
 ### Produktive Übergabe & Betrieb
 
-Brauchen Sie eine produktive Beleg- oder ERP-Übergabe, einmalig oder als laufender Betrieb? -> https://www.fudaut.com/de/belegeingang
+Brauchen Sie eine produktive Beleg- oder ERP-Übergabe oder durchgängige agentische Abteilungsprozesse, einmalig oder als laufender Betrieb?
+- Agentische Prozess-Transformation (Deutsch): https://www.fudaut.com/de/agentische-prozesse
+- Agentic Department Operations (English): https://www.fudaut.com/en/agentic-operations
+- Belegeingang & DATEV-Übergabe: https://www.fudaut.com/de/belegeingang
 
 ---
 
